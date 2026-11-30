@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nithish Raja S | AI &amp; Data Science • Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Nithish Raja S — B.Tech Artificial Intelligence and Data Science student, aspiring software developer, and AI, ML, full-stack, and robotics builder."
+    />
+    <meta
+      name="keywords"
+      content="Nithish Raja S, AI and Data Science, Software Developer, Machine Learning, Full-Stack Developer, Robotics, Jetson Nano, ESP32, Portfolio"
+    />
+    <meta name="author" content="Nithish Raja S" />
+    <meta property="og:title" content="Nithish Raja S | Developer &amp; AI Portfolio" />
+    <meta
+      property="og:description"
+      content="Building Intelligent Solutions Through Code, AI &amp; Innovation. Explore projects in CCTV intelligence, humanoid robotics, and full-stack software development."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0a0f1f" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem('nithish-portfolio-theme');
+          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          const theme = saved === 'light' || saved === 'dark' ? saved : prefersDark ? 'dark' : 'dark';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased dark:bg-[#070b18] dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
